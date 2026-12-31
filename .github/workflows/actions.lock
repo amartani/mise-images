@@ -9,7 +9,7 @@ workflows:
         - 'docker/login-action@v4.8.0'
         - 'docker/setup-buildx-action@v4.4.1'
         - 'docker/setup-qemu-action@v4.4.0'
-        - 'peter-evans/dockerhub-description@v5.0.0'
+        - 'peter-evans/dockerhub-description@v5.0.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -36,8 +36,8 @@ dependencies:
         commit: 'sha1-99012661954931238ded8c8b007157a8430204e1'
         owner_id: 5429470
         repo_id: 288487894
-    'peter-evans/dockerhub-description@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-1b9a80c056b620d92cedb9d9b5a223409c68ddfa'
+    'peter-evans/dockerhub-description@v5.0.1':
+        ref: 'v5.0.1'
+        commit: 'sha1-19aa72802ae6730a0c3106ae5a7927a91d2177d4'
         owner_id: 18365890
         repo_id: 193685475
